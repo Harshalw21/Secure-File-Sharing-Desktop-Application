@@ -1,0 +1,28 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Old build artifacts
+build/
+dist/
+*.spec
+*.exe
+
+# Local database and encrypted output files
+*.db
+*.sqlite
+*.sqlite3
+encrypted_files/
+*.encrypted
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
